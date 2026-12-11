@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <title>FORMULARIO</title>
+</head>
+<body>
+    <form>
+        <p>
+            <label for="name">NOMBRE:</label>
+            <input type="text" id="name" name="name" placeholder="Escribe tu nombre">
+        </p>
+        
+        <p>
+            <label for="surname">APELLIDOS:</label>
+            <input type="text" id="surname" name="surname" placeholder="Escribe tus apellidos">
+        </p>
+
+        <p>
+            <label for="year">EDAD:</label>
+            <input type="number" id="year" name="year" placeholder="Escribe tu edad">
+        </p>
+        
+        <p>
+            <label for="date">FECHA NACIMIENTO:</label>
+            <input type="date" id="date" name="date">
+        </p>
+        
+        <p>
+           SEXO:
+            <input type="radio" class="sex" name="sex" value="hombre">
+            <label for="man">HOMBRE</label>
+            <input type="radio" class="sex" name="sex" value="mujer">
+            <label for="woman">MUJER</label>
+        </p>
+        
+         <p>
+            <label for="number">TELÉFONO:</label>
+            <input type="tel" name="number" id="number" placeholder="Escribe tu num de teléfono">
+        </p>
+
+        <br>
+        
+        <p>
+            <label for="direction">DIRECCIÓN:</label>
+            <textarea id="direction" name="direction" placeholder="Escribe tu dirección"></textarea>
+        </p>
+        
+        <p>
+            <input type="checkbox" id="info" name="info">
+            <label for="info">Recibir información de la suscripción</label>
+        </p>
+
+        <button id="Enviar" name="Enviar" value="Enviar">Enviar</button>
+    </form>
+</body>
+</html>
